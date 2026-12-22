@@ -31,7 +31,7 @@ export const About = () => {
                 <span className="text-[#E5C583] font-semibold">
                   Artificial Intelligence and Data Science
                 </span>{" "}
-                at Dhaanish Ahmed College of Engineering, Chennai, maintaining an academic CGPA of{" "}
+                at Dhaanish Chennai College of Engineering, maintaining an academic CGPA of{" "}
                 <span className="text-[#F5F3EF] font-bold font-mono">8.9/10</span>.
               </p>
               <p>
