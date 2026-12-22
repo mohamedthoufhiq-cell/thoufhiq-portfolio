@@ -53,7 +53,7 @@ export const profile = {
   fullName: "Mohamed Thoufhiq H",
   title: "AI & Data Science Undergrad · Backend & Systems Enthusiast",
   degree: "B.Tech – Artificial Intelligence and Data Science",
-  college: "Dhaanish Ahmed College of Engineering, Chennai",
+  college: "Dhaanish Chennai College of Engineering",
   graduation: "2024 – 2028",
   cgpa: "8.9",
   email: "mohamedthoufhiq@gmail.com",
@@ -63,7 +63,7 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/mohamed-thoufhiq-775934328",
   github: "https://github.com/mohamedthoufhiq-cell",
   resumePath: "/Mohamed_Thoufhiq_Resume.pdf",
-  bio: "Third-year B.Tech Artificial Intelligence and Data Science student with a CGPA of 8.9/10 at Dhaanish Ahmed College of Engineering, Chennai. Passionate about backend architecture, intelligent recommendation systems, machine learning fundamentals, and building reliable, scalable software solutions.",
+  bio: "Third-year B.Tech Artificial Intelligence and Data Science student with a CGPA of 8.9/10 at Dhaanish Chennai College of Engineering. Passionate about backend architecture, intelligent recommendation systems, machine learning fundamentals, and building reliable, scalable software solutions.",
   languages: [
     { name: "English", level: "Fluent" },
     { name: "Tamil", level: "Native" },
@@ -73,7 +73,7 @@ export const profile = {
 
 export const stats = [
   { value: "8.9", label: "Current CGPA", sublabel: "Academic Excellence" },
-  { value: "2024–28", label: "B.Tech AI & DS", sublabel: "Dhaanish Ahmed College" },
+  { value: "2024–28", label: "B.Tech AI & DS", sublabel: "Dhaanish Chennai College of Engineering" },
   { value: "6+", label: "Projects & Architectures", sublabel: "AI, Systems & Backend" },
   { value: "4+", label: "Hackathons & Challenges", sublabel: "National & Regional" },
 ];
