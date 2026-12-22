@@ -39,7 +39,7 @@ export const Footer = () => {
               </span>
             </a>
             <p className="text-xs text-[#7A7770] text-center md:text-left max-w-sm">
-              B.Tech Artificial Intelligence and Data Science at Dhaanish Ahmed College of Engineering, Chennai.
+              B.Tech Artificial Intelligence and Data Science at Dhaanish Chennai College of Engineering.
             </p>
           </div>
 
