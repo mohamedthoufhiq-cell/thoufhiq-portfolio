@@ -65,7 +65,7 @@ export const Hero = () => {
             <p className="text-base sm:text-lg text-[#A19E95] leading-relaxed mb-8 max-w-2xl">
               B.Tech Artificial Intelligence & Data Science undergraduate at{" "}
               <span className="text-[#F5F3EF] font-medium">
-                Dhaanish Ahmed College of Engineering, Chennai
+                Dhaanish Chennai College of Engineering
               </span>{" "}
               (2024–2028) with a{" "}
               <span className="inline-flex items-center px-2 py-0.5 rounded bg-[#D4AF37]/15 text-[#F3E5AB] border border-[#D4AF37]/30 font-mono text-sm font-semibold">
